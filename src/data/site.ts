@@ -1,11 +1,11 @@
 // All editable content lives here. Swap text, links and images without touching components.
-import throttlerush from '/throttlerush.jpg'
-import fakeyn from '/fakeyn.jpg'
-import llxllie from '/llxllie.jpg'
-import obsessive from '/obsessive-gamer.jpg'
-import nezar from '/nezar.jpg'
-import cheesy from '/cheesymembey.jpg'
-import voice from '/voice.jpg'
+const throttlerush = '/throttlerush.jpg'
+const fakeyn = '/fakeyn.jpg'
+const llxllie = '/llxllie.jpg'
+const obsessive = '/obsessive-gamer.jpg'
+const nezar = '/nezar.jpg'
+const cheesy = '/cheesymembey.jpg'
+const voice = '/voice.jpg'
 
 export const site = {
   brand: 'ARCANE',
