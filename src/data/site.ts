@@ -5,7 +5,7 @@ const llxllie = '/llxllie.jpg'
 const obsessive = '/obsessive-gamer.jpg'
 const nezar = '/nezar.jpg'
 const cheesy = '/cheesymembey.jpg'
-const voice = '/voice.jpg'
+const voice = 'https://yt3.ggpht.com/6hD0HBe7gNj9dnwpVpHyc7aIE8B8pNXXRK1K_rg7bIGBh8bqj7hZDCMoR-6Vb7yCJQ6dzaGBTw=s800-c-k-c0x00ffffff-no-rj'
 
 export const site = {
   brand: 'ARCANE',
