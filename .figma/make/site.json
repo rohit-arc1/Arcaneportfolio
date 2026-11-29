@@ -1,0 +1,10 @@
+{
+  "description": "A bold, interactive portfolio for designers and creative developers to showcase projects, experiments, skills, and invite collaboration.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
