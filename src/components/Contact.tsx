@@ -1,7 +1,7 @@
 import { motion } from 'motion/react'
-import { ArrowUp, Check, Copy, ExternalLink, Mail } from 'lucide-react'
+import { ArrowUp, ArrowUpRight, Check, Copy, ExternalLink, Mail } from 'lucide-react'
 import { useState } from 'react'
-import { nav, site } from '@/data/site'
+import { nav, site, socials } from '@/data/site'
 import { LogoMark } from './Logo'
 import { Magnetic } from './Magnetic'
 import { RevealText } from './Reveal'
@@ -13,6 +13,32 @@ function DiscordIcon({ size = 22 }: { size?: number }) {
       <path d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18 18 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.8 19.8 0 0 0 6 3l1.3-2a12.8 12.8 0 0 1-2-1l.5-.4a14 14 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.7 19.7 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.7ZM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z" />
     </svg>
   )
+}
+
+function InstagramIcon({ size = 22 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.25" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4.2" />
+      <circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none" />
+    </svg>
+  )
+}
+
+// YT Jobs mark: a play button inside a briefcase
+function YTJobsIcon({ size = 22 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.25" strokeLinejoin="round" aria-hidden="true">
+      <path d="M9 6V4.5h6V6" />
+      <rect x="2.5" y="6" width="19" height="14" rx="1.5" />
+      <path d="M10.2 10.2v5.6l4.6-2.8z" fill="currentColor" />
+    </svg>
+  )
+}
+
+const socialStyle = {
+  ytjobs: { Icon: YTJobsIcon, chip: 'bg-[#FF0033] text-white', hover: 'hover:bg-volt' },
+  instagram: { Icon: InstagramIcon, chip: 'bg-cobalt text-white', hover: 'hover:bg-volt' },
 }
 
 export function Contact() {
@@ -32,7 +58,7 @@ export function Contact() {
       <section id="contact" className="grain relative overflow-hidden border-t-[3px] border-ink bg-volt" aria-labelledby="contact-title">
         <div className="mx-auto max-w-[1400px] px-4 pb-20 pt-24 sm:px-6 lg:pt-32">
           <div className="flex items-center gap-3 font-mono text-xs uppercase">
-            <span className="border-2 border-ink px-1.5 py-0.5 font-bold">08</span>
+            <span className="border-2 border-ink px-1.5 py-0.5 font-bold">07</span>
             <span className="h-[2px] w-10 bg-ink" />
             <span>Got footage? Let's talk</span>
           </div>
@@ -126,6 +152,35 @@ export function Contact() {
                   {copied ? 'Discord ID copied to clipboard' : ''}
                 </p>
               </div>
+
+              {/* Profiles */}
+              <ul className="mt-6 grid gap-4 sm:grid-cols-2">
+                {socials.map((s, i) => {
+                  const { Icon, chip, hover } = socialStyle[s.icon]
+                  return (
+                    <li key={s.label}>
+                      <Magnetic strength={0.15} className="w-full">
+                        <a
+                          href={s.href}
+                          target="_blank"
+                          rel="noreferrer"
+                          data-cursor="visit"
+                          className={`group flex items-center gap-4 border-[3px] border-ink bg-paper p-4 shadow-hard transition-all hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-hard-sm ${hover} ${i % 2 ? 'sm:rotate-1' : 'sm:-rotate-1'}`}
+                        >
+                          <span className={`grid h-12 w-12 shrink-0 place-items-center border-[3px] border-ink ${chip}`}>
+                            <Icon size={24} />
+                          </span>
+                          <span className="min-w-0 flex-1">
+                            <span className="block font-display text-xl uppercase leading-none sm:text-2xl">{s.label}</span>
+                            <span className="mt-1 block truncate font-mono text-xs">{s.handle}</span>
+                          </span>
+                          <ArrowUpRight className="shrink-0 transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1" strokeWidth={2.5} />
+                        </a>
+                      </Magnetic>
+                    </li>
+                  )
+                })}
+              </ul>
             </div>
           </div>
         </div>
@@ -147,6 +202,13 @@ export function Contact() {
               <li key={n.href}>
                 <a href={n.href} className="underline-offset-4 hover:text-volt hover:underline">
                   {n.label}
+                </a>
+              </li>
+            ))}
+            {socials.map((s) => (
+              <li key={s.href}>
+                <a href={s.href} target="_blank" rel="noreferrer" className="text-volt underline-offset-4 hover:underline">
+                  {s.label} ↗
                 </a>
               </li>
             ))}

@@ -18,7 +18,7 @@ export function Testimonials() {
   return (
     <section id="reviews" className="relative overflow-hidden border-t-[3px] border-ink bg-paper" aria-labelledby="reviews-title">
       <div className="mx-auto max-w-[1400px] px-4 pb-16 pt-24 sm:px-6 lg:pt-32">
-        <SectionLabel n="07">Kind words</SectionLabel>
+        <SectionLabel n="06">Kind words</SectionLabel>
         <h2 id="reviews-title" className="mt-6 max-w-5xl font-display text-[clamp(2.8rem,8vw,7rem)] uppercase leading-[0.85] tracking-[-0.04em]">
           <RevealText text="Creators say" className="block" />
           <span className="block text-right">

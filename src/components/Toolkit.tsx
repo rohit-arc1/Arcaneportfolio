@@ -12,7 +12,7 @@ export function Toolkit() {
       <div className="mx-auto max-w-[1400px] px-4 py-24 sm:px-6 lg:py-28">
         <div className="mb-14 flex flex-wrap items-end justify-between gap-6">
           <div>
-            <SectionLabel n="06">Skills & tools</SectionLabel>
+            <SectionLabel n="05">Skills & tools</SectionLabel>
             <h2 id="toolkit-title" className="mt-6 font-display text-[clamp(2.6rem,7vw,6rem)] uppercase leading-[0.85] tracking-[-0.04em]">
               The toolkit<span className="text-flame">_</span>
             </h2>

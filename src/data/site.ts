@@ -1,11 +1,11 @@
 // All editable content lives here. Swap text, links and images without touching components.
-const throttlerush = '/throttlerush.jpg'
-const fakeyn = '/fakeyn.jpg'
-const llxllie = '/llxllie.jpg'
-const obsessive = '/obsessive-gamer.jpg'
-const nezar = '/nezar.jpg'
-const cheesy = '/cheesymembey.jpg'
-const voice = '/voice.jpg'
+import throttlerush from '@/assets/avatars/throttlerush.jpg'
+import fakeyn from '@/assets/avatars/fakeyn.jpg'
+import llxllie from '@/assets/avatars/llxllie.jpg'
+import obsessive from '@/assets/avatars/obsessive-gamer.jpg'
+import nezar from '@/assets/avatars/nezar.jpg'
+import cheesy from '@/assets/avatars/cheesymembey.jpg'
+import voice from '@/assets/voice.jpg'
 
 export const site = {
   brand: 'ARCANE',
@@ -16,11 +16,15 @@ export const site = {
   altEmail: 'rohit15907@gmail.com',
 }
 
+export const socials = [
+  { label: 'YT Jobs', handle: '@Arcane', href: 'https://ytjobs.co/@Arcane', icon: 'ytjobs' },
+  { label: 'Instagram', handle: '@arcane_.visuals', href: 'https://www.instagram.com/arcane_.visuals/', icon: 'instagram' },
+] as const
+
 export const nav = [
   { label: 'About', href: '#about' },
   { label: 'Work', href: '#work' },
   { label: 'Services', href: '#services' },
-  { label: 'Playground', href: '#playground' },
   { label: 'Reviews', href: '#reviews' },
   { label: 'Contact', href: '#contact' },
 ]

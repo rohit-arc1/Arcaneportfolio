@@ -6,7 +6,6 @@ import { Cursor } from './components/Cursor'
 import { Hero } from './components/Hero'
 import { Marquee } from './components/Marquee'
 import { Nav } from './components/Nav'
-import { Playground } from './components/Playground'
 import { Services } from './components/Services'
 import { Testimonials } from './components/Testimonials'
 import { Toolkit } from './components/Toolkit'
@@ -34,7 +33,6 @@ export default function App() {
         <About />
         <Work />
         <Services />
-        <Playground />
         <Toolkit />
         <Testimonials />
       </main>

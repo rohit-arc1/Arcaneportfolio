@@ -1,7 +1,6 @@
 import { motion } from 'motion/react'
 import { ArrowUpRight, Camera, Film, Gamepad2, Smartphone, Sparkles, MonitorPlay } from 'lucide-react'
 import { services } from '@/data/site'
-import { RevealText } from './Reveal'
 import { SectionLabel } from './SectionLabel'
 
 const icons = { youtube: MonitorPlay, smartphone: Smartphone, gamepad: Gamepad2, camera: Camera, film: Film, sparkles: Sparkles }
@@ -10,21 +9,10 @@ const fills = { volt: 'bg-volt', flame: 'bg-flame', cobalt: 'bg-cobalt' }
 export function Services() {
   return (
     <section id="services" className="relative border-t-[3px] border-ink" aria-labelledby="services-title">
-      <div className="mx-auto grid max-w-[1400px] gap-8 px-4 pb-10 pt-24 sm:px-6 lg:grid-cols-12 lg:pt-32">
-        <div className="lg:col-span-5">
-          <SectionLabel n="04">What I offer</SectionLabel>
-          <h2 id="services-title" className="mt-6 font-display text-[clamp(3rem,8vw,7rem)] uppercase leading-[0.85] tracking-[-0.04em]">
-            <RevealText text="Six ways" className="block" />
-            <RevealText text="to keep" className="block" delay={0.1} />
-            <span className="block">
-              <RevealText text="them" delay={0.2} />
-              <span className="inline-block -rotate-3 bg-cobalt px-2 text-white">hooked</span>
-            </span>
-          </h2>
-        </div>
-        <p className="self-end font-grotesk text-lg leading-snug lg:col-span-4 lg:col-start-9">
-          Whatever you film, the brief is the same: make people stay. Pick a format — or mix them for a full channel workflow.
-        </p>
+      <div className="mx-auto max-w-[1400px] px-4 pb-10 pt-24 sm:px-6 lg:pt-32">
+        <SectionLabel n="04" as="h2" id="services-title">
+          What I offer
+        </SectionLabel>
       </div>
 
       <ul className="border-t-[3px] border-ink">
