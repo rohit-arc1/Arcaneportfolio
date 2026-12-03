@@ -1,11 +1,11 @@
 // All editable content lives here. Swap text, links and images without touching components.
-import throttlerush from '@/assets/avatars/throttlerush.jpg'
-import fakeyn from '@/assets/avatars/fakeyn.jpg'
-import llxllie from '@/assets/avatars/llxllie.jpg'
-import obsessive from '@/assets/avatars/obsessive-gamer.jpg'
-import nezar from '@/assets/avatars/nezar.jpg'
-import cheesy from '@/assets/avatars/cheesymembey.jpg'
-import voice from '@/assets/voice.jpg'
+const throttlerush = 'https://yt3.ggpht.com/EtK-Lq3BX_3_atMU5COhXhFqpmCu13wvbmwTX3Y3l1zvE9UOc1Gp_DLItunalM1N0QYI_W1Rb3c=s800-c-k-c0x00ffffff-no-rj'
+const fakeyn = 'https://yt3.ggpht.com/aD_y0sS6FrUzKbrcFJ2dMf_nlgJpQ1ki-Ae2DtEFoj2pfXYIaHxPFP4b6LUhDgQtAgDluPsL2g=s800-c-k-c0x00ffffff-no-rj'
+const llxllie = 'https://yt3.ggpht.com/AGuUuCNi4TR1aeuZKVMNWaKB7VDJs-WKR8V8uxEHcbgI7IWKC3ER_lH7cInAyfSOl8K-feSp=s800-c-k-c0x00ffffff-no-rj'
+const obsessive = 'https://yt3.ggpht.com/wQOoQRlNtnmst--9pLKymT6cY_IeTxzkQyX3U3Q-yBuDoD6kBkTxxHAHCyHVSeBfiEbE3_O5=s800-c-k-c0x00ffffff-no-rj'
+const nezar = 'https://yt3.ggpht.com/UAKdKnN-bFZgoYo9eOttSVcToWF4wq2jTDsyAN_BKt5iCNGb4u437JEAewWflpe0__7kqIpP=s800-c-k-c0x00ffffff-no-rj'
+const cheesy = 'https://yt3.ggpht.com/errn3km5bFXkRvN9uq8kFZB8UTjZNN-0mAMdBI-OQI53kofnvnlBGOivXa3_LKwWaipwRKNFDA=s800-c-k-c0x00ffffff-no-rj'
+const voice = 'https://yt3.ggpht.com/6hD0HBe7gNj9dnwpVpHyc7aIE8B8pNXXRK1K_rg7bIGBh8bqj7hZDCMoR-6Vb7yCJQ6dzaGBTw=s800-c-k-c0x00ffffff-no-rj'
 
 export const site = {
   brand: 'ARCANE',
